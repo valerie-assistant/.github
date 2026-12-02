@@ -10,7 +10,7 @@ Free to use. Your chats stay on your machine, with no cloud account needed.</p>
 <p align="center">
   <a href="https://valerie-assistant.github.io"><b>Website</b></a> ·
   <a href="https://htmlgifted-cyber.itch.io/valerie-assistant"><b>Download (itch.io)</b></a> ·
-  <a href="https://github.com/HtmlGifted-cyber/valerie-assistant"><b>Source code</b></a>
+  <a href="https://github.com/valerie-assistant/valerie-assistant"><b>Source code</b></a>
 </p>
 
 ## What is this page?
@@ -35,11 +35,11 @@ optional and only used if you add your own key.
 |---|---|
 | [Website](https://valerie-assistant.github.io) | Overview, features, install steps and privacy |
 | [Download on itch.io](https://htmlgifted-cyber.itch.io/valerie-assistant) | Ready-made packages: Linux (.deb) and the Android companion app. Windows is coming soon. |
-| [Source code](https://github.com/HtmlGifted-cyber/valerie-assistant) | The full project, build steps and documentation |
+| [Source code](https://github.com/valerie-assistant/valerie-assistant) | The full project, build steps and documentation |
 
 ## Get help
 
-Found a bug or have a question? [Open an issue](https://github.com/HtmlGifted-cyber/valerie-assistant/issues):
+Found a bug or have a question? [Open an issue](https://github.com/valerie-assistant/valerie-assistant/issues):
 say what you were doing, what you expected, and any error message.
 
 <sub>Made by Jeremy A. Henry ([@HtmlGifted-cyber](https://github.com/HtmlGifted-cyber)).</sub>
